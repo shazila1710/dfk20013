@@ -1,7 +1,7 @@
 # Info JTMK — pelan laman web
 
-- Nama:NORSHAZILA NATASHA BINTI MOHD ASRAN
-- No. pendaftaran:10DIT26F1164
+- Nama:
+- No. pendaftaran:
 - Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Balik Pulau)
 
 ## Halaman
